@@ -1,0 +1,20 @@
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+body{font-family:system-ui,sans-serif;background:#eef3f1;color:#172b27;line-height:1.5}
+header{background:#14443b;color:#fff;padding:14px 16px;display:flex;justify-content:space-between;align-items:center}
+h1{font-size:1.3rem}h2{font-size:1.1rem}
+main{max-width:640px;margin:auto;padding:16px;display:grid;gap:16px}
+form,section,details,li{background:#fff;border-radius:12px;padding:14px}
+form,section{display:grid;gap:10px}
+input{display:block;width:100%;padding:10px;border:1px solid #9bb0aa;border-radius:8px;font-size:1rem}
+button{background:#14443b;color:#fff;border:0;border-radius:8px;padding:10px 14px;font-size:1rem;min-height:44px}
+header button{background:#fff;color:#14443b}
+ul{list-style:none;display:grid;gap:10px}
+li.bajo{border-left:6px solid #c2410c}
+.acciones{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+dialog{margin:auto;width:min(92vw,400px);max-height:90vh;border:0;border-radius:12px;background:#fff;color:inherit}
+dialog::backdrop{background:#000a}
+dialog form{padding:18px}
+#vError,#estado{color:#9a3412;overflow-wrap:anywhere}
+strong,li{overflow-wrap:anywhere}
+#vNo{background:#eef3f1;color:#14443b}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14443b">
+<title>Inventario Fácil</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><h1>Inventario Fácil</h1><button id="instalar" hidden>Instalar</button></header>
+<main>
+  <p id="estado" role="status"></p>
+  <button type="button" id="restablecer" hidden>Restablecer datos dañados</button>
+  <form id="form">
+    <h2 id="tituloForm">Agregar producto</h2>
+    <label>Nombre<input id="nombre" required maxlength="80"></label>
+    <label>Cantidad<input id="cantidad" type="number" min="0" step="1" required></label>
+    <label>Avisar cuando queden<input id="minimo" type="number" min="0" step="1" value="1" required></label>
+    <button>Guardar</button><button type="button" id="cancelar" hidden>Cancelar</button>
+  </form>
+  <input id="buscar" type="search" placeholder="Buscar producto" aria-label="Buscar producto">
+  <ul id="lista"></ul>
+  <details><summary>Últimos movimientos</summary><ul id="historial"></ul></details>
+  <section>
+    <h2>Respaldo</h2>
+    <button id="exportar">Exportar respaldo</button>
+    <label>Importar respaldo<input id="importar" type="file" accept=".json,application/json"></label>
+  </section>
+</main>
+<dialog id="ventana" aria-labelledby="vTitulo">
+  <form id="vForm">
+    <h2 id="vTitulo"></h2>
+    <p id="vTexto"></p>
+    <label id="vCampo">Cantidad de piezas<input id="vNumero" type="number" inputmode="numeric" min="1" step="1" required></label>
+    <p id="vError" role="alert"></p>
+    <button id="vOk">Aceptar</button><button type="button" id="vNo">Cancelar</button>
+  </form>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
